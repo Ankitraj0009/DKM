@@ -13,3 +13,7 @@ dkm_results/
 .idea/
 .DS_Store
 Thumbs.db
+loot/
+dkm_results/
+__pycache__/
+venv/
