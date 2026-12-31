@@ -1,5 +1,3 @@
 requests>=2.31.0
 pillow>=10.0.0
-
-# optional
-# qrcode>=7.4.2
+qrcode>=7.4.2
