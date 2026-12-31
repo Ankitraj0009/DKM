@@ -1,19 +1,7 @@
 __pycache__/
-*.py[cod]
-venv/
+*.pyc
+dkm_results/
+loot/
 .env
-*.log
-
-# runtime output
-loot/
-dkm_results/
-
-# editors / OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-loot/
-dkm_results/
-__pycache__/
 venv/
+.venv/
